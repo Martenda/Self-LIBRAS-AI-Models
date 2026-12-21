@@ -58,7 +58,7 @@ You'll love to try the final product in production! Check it out at: **[self-lib
 
 Read the full monograph: [Article at the Institutional Repository](https://repositorio.udesc.br/entities/publication/c370637b-e1fd-4e3e-9a79-0e7fcd44db5e)
 
-See the presentation: [Presentation to the Doctoral Committee.pdf](https://github.com/user-attachments/files/19609969/Apresentacao.para.Banca.-.Self.LIBRAS.vFinal.pdf)
+See the presentation: [Thesis defense presentation (PDF)](https://github.com/user-attachments/files/19609969/Apresentacao.para.Banca.-.Self.LIBRAS.vFinal.pdf)
 
 ## On The News
 
